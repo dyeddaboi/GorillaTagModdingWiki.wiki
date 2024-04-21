@@ -7,6 +7,6 @@ A new folder named "plugins" will be generated inside the BepInEx folder, this i
 The first mod you need to install for mod making is Utilla, this is to ensure that you can properly follow the modding guidelines and also provides a few useful details as well.
 
 Here are a few sources to get started:
-- Modding Template (No page yet)
+- [Modding Template] (https://github.com/dyeddaboi/GorillaTagModdingWiki/wiki/Modding-Template)
 - GorillaTagger (No page yet)
 - Input (No page yet)
