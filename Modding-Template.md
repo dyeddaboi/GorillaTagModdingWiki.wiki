@@ -1,0 +1,2 @@
+# Modding Template
+Graicc's Modding Template is a great way to get started with mod making, though it is not recommended for those who are more experienced. You can find a tutorial on how to use it [here](https://github.com/Graicc/GorillaTagModTemplate). Though there are a few things about it you will have to change. (WIP)
