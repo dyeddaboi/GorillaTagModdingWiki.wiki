@@ -1,1 +1,1 @@
-Welcome to the GorillaTagModdingWiki wiki!
+Welcome to the GorillaTagModdingWiki!
